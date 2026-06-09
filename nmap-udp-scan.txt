@@ -1,0 +1,22 @@
+# Nmap 7.99 scan initiated Tue Jun  9 11:06:18 2026 as: /usr/lib/nmap/nmap -sU -sV -sC --top-ports 1000 -T4 -oN nmap-udp-scan.txt 10.129.18.196
+Warning: 10.129.18.196 giving up on port because retransmission cap hit (6).
+Nmap scan report for 10.129.18.196
+Host is up (0.046s latency).
+Not shown: 987 closed udp ports (port-unreach)
+PORT      STATE         SERVICE        VERSION
+68/udp    open|filtered dhcpc
+161/udp   open          snmp           SNMPv1 server (public)
+626/udp   open|filtered serialnumberd
+1885/udp  open|filtered vrtstrapserver
+17494/udp open|filtered unknown
+18832/udp open|filtered unknown
+18958/udp open|filtered unknown
+19682/udp open|filtered unknown
+19933/udp open|filtered unknown
+24511/udp open|filtered unknown
+32771/udp open|filtered sometimes-rpc6
+35794/udp open|filtered unknown
+50164/udp open|filtered unknown
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Tue Jun  9 11:26:02 2026 -- 1 IP address (1 host up) scanned in 1184.03 seconds
